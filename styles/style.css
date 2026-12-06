@@ -1,0 +1,124 @@
+body {
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 24px;
+    padding: 15px 20px 5px;
+    margin: 0;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+p, div, li, span, aside, a {
+    font-size: 16px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 15px 20px;
+    background-color: #262626;
+}
+
+nav li {
+    margin-bottom: 8px;
+}
+
+nav li:last-child {
+    margin-bottom: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+.cards-row {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.card {
+    flex: 0 0 150px;
+    width: 150px;
+    max-width: 150px;
+    text-align: center;
+}
+.card .box-dark {
+    display: block;
+    width: 150px;
+    min-width: 150px;
+    max-width: 150px;
+    height: 90px;
+    background-color: #262626;
+    margin: 0 auto;
+}
+
+.card h3 {
+    margin: 10px 0 4px;
+    font-size: 16px;
+}
+
+.card p {
+    margin: 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.prew {
+    width: 200px;
+    height: 100px;
+    background-color: #262626;
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 10px;
+}
+
+.content {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.content main {
+    width: 70%;
+    padding: 0;
+}
+
+aside {
+    width: 28%;
+    background-color: #f4f4f4;
+    padding: 15px;
+}
+
+article {
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #dddddd;
+}
+
+footer {
+    padding: 15px 20px;
+}

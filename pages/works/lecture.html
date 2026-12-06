@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лекция 4. Формы</title>
+</head>
+<body>
+    <form method="post" action="../admin/add_story.php">
+        <input type="text" name="txtName" size="40" maxlength="5" value="Текст по умолчанию">
+        <input type="password" name="txtName" size="10" maxlength="5">
+        <input type="submit" name="send" value="span@paspam.ru">
+        <input type="hidden" value="span@paspam.ru">
+        
+        <input name="mycolor" type="checkbox" value="red" checked>
+        <label>Красный (выбран по умолчанию)</label>
+        
+        <input name="mycolor" type="checkbox" value="blue">
+        <label>Синий</label>
+        
+        <input name="mycolor" type="checkbox" value="black">
+        <label>Черный</label>
+        
+        <input name="mycolor" type="radio" value="white">
+        <label>Белый</label>
+        
+        <input name="mycolor" type="radio" value="green" checked>
+        <label>Зеленый (выбран по умолчанию)</label>
+        
+        <input name="mycolor" type="radio" value="blue">
+        <label>Синий</label>
+        
+        <input type="reset" name="Reset" value="Очистить форму">
+        <input type="submit" value="Отправить запрос">
+        
+        <select name="list" size="3">
+            <option value="Значение">Первый элемент списка</option>
+            <option value="Значение">Второй элемент списка</option>
+        </select>
+
+        <select>
+            <optgroup label="Цвет">
+                <option value="c1">Зеленый</option>
+                <option value="c2">Красный</option>
+                <option value="c3">Черный</option>
+            </optgroup>
+            <optgroup label="Тон">
+                <option value="s1">Светлый</option>
+                <option value="s2">Темный</option>
+                <option value="s3">Средний</option>
+            </optgroup>
+        </select>
+
+        <textarea name="textarea" cols="15" rows="10" readonly>
+Текст, который находится внутри textarea, отображается в нем в качестве значения по умолчанию. Его нельзя изменить, так как указан атрибут readonly.
+        </textarea>
+
+        <fieldset>
+            <legend>Оформление отзыва</legend>
+        </fieldset>
+        <fieldset>
+            <legend>Оформление отзыва</legend>
+        </fieldset>
+
+        <label for="comments">Хотите ли вы оставить отзыв?</label>
+        <textarea id="comments"></textarea>
+
+        <label>Мужчина</label>
+        <input id="sex" type="checkbox">
+        <label>Женщина</label>
+        <button type="submit">Отправить</button>
+
+    </form>  
+    <form enctype="multipart/form-data" action="upload.php" method="post">
+        <p>Загрузите файл: <input name="myfile" type="file"></p>
+        <p><input type="submit" value="Отправить"></p>
+    </form>
+
+</body>
+</html>
+
+
+

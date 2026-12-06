@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px; /* Внешний отступ */
+}
+
+h3 {
+    color: #2c3e50; /* Текст цвета */
+    border-bottom: 1px solid #ccc; /* Создает нижнюю границу */
+    padding-bottom: 5px; /* Добавляет внутренний отступ снизу */
+    margin-top: 30px; /* Задает внешний отступ сверху */
+}
+
+.p1 { text-align: center; } /* Выравнивание по центру */
+.p2 { text-align: right; } /* Выравнивание по правому краю */
+.p3 { text-align: justify; } /* Выравнивание по ширине */
+.p4 { text-indent: 50px; } /* Красная строка */
+.p5 { text-indent: -25px; margin-left: 30px; } /* Добавил отступ слева, чтобы отрицательный выступ было видно */
+.p6 { line-height: 2; } /* Межстрочный интервал */
+.p7 { line-height: 0.8; } /* уменьшает межстрочный интервал */
+.p8 { letter-spacing: 5px; } /* Расстояние между буквами */
+.p9 { word-spacing: 15px; } /* Расстояние между словами */
+.p10 { text-decoration: underline; } /* Подчеркивает текст */
+
+#p11 { text-decoration: line-through; } /* Зачеркивает текст */
+#p14 { text-transform: uppercase; } /* Все буквы заглавные */
+#p15 { text-transform: lowercase; } /* Все буквы строчные */
+#p16 { text-transform: capitalize; } /* Первая буква каждого слова с заглавной */
+#p17 { text-shadow: 2px 2px 4px rgba(0,0,0,0.5); } /* Тень к тексту, сдвиг, размытие, цвет тени */
+#p18 { font-weight: bold; } /* Жирный */
+#p19 { font-style: italic; } /* Курсив */
+#p20 { font-size: 24px; } /* Размер шрифта */
+#p21 { color: red; } /* Красный текст */

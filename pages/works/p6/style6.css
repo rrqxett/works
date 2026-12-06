@@ -1,0 +1,170 @@
+
+/* Убираю лишние отступы по умолчанию и задаю единый расчёт размеров */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Основные стили страницы */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    background-color: #f4f6f9;
+    color: #222222;
+}
+
+/* Шапка сайта */
+header {
+    background-color: #1f3a52;
+    color: #ffffff;
+    padding: 20px 30px;
+}
+
+header h1 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+/* Меню навигации в одну строку */
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav li {
+    margin-right: 16px;
+}
+
+nav li:last-child {
+    margin-right: 0;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Располагаю боковую панель и новости рядом */
+.page-layout {
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+/* Боковой блок с дополнительной информацией */
+.sidebar {
+    flex: 0 0 260px;
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #1f3a52;
+}
+
+.sidebar p {
+    margin-bottom: 8px;
+}
+
+/* Блок новостей */
+.news-list {
+    flex: 1;
+}
+
+.news-list > h2 {
+    font-size: 22px;
+    margin-bottom: 16px;
+    color: #1f3a52;
+}
+
+/* Карточка одной новости */
+.news-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+}
+
+.news-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+figure {
+    margin: 12px 0;
+}
+
+/* Размер картинок внутри новостей */
+.small-img {
+    display: block;
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #555555;
+    margin-top: 6px;
+}
+
+.news-date {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666666;
+}
+
+/* Подвал сайта */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    background-color: #1f3a52;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.footer h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.footer address {
+    font-style: normal;
+    margin-bottom: 12px;
+}
+
+.footer p {
+    margin-bottom: 6px;
+}
+
+.footer a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* На маленьких экранах ставлю колонки друг под друга */
+@media (max-width: 768px) {
+    .page-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex: none;
+    }
+}

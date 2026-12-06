@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа 6 - Семантическая верстка</title>
+    <link rel="stylesheet" href="style6.css">
+</head>
+<body>
+
+    <header>
+        <h1>Персональный сайт Цукановой</h1>
+
+        <!-- Блок навигации по разделам сайта -->
+        <nav aria-label="Основная навигация">
+            <ul>
+                <li><a href="../../index.html">Главная</a></li>
+                <li><a href="../../pages/news.html">Новости</a></li>
+                <li><a href="../../pages/personal.html">Личный кабинет</a></li>
+                <li><a href="work.html">Мои работы</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-layout">
+        <!-- Боковой блок с дополнительной информацией -->
+        <aside class="sidebar">
+            <h2>Дополнительно</h2>
+            <p><strong>Город:</strong> Пермь</p>
+            <p><strong>Погода:</strong> 2°C, ясно</p>
+            <p><strong>Дата:</strong> <time datetime="2026-11-10">10 ноября 2026 г.</time></p>
+        </aside>
+
+        <!-- Секция с лентой новостей -->
+        <section class="news-list">
+            <h2>Последние новости</h2>
+
+            <!-- Первая новость -->
+            <article class="news-card">
+                <h3>Открытие нового вида глубоководных рыб</h3>
+
+                <!-- Иллюстрация и подпись к ней -->
+                <figure>
+                    <a href="../../pages/news.html">
+                        <!-- Путь к картинке из папки pages/works/p6 в корень img/img -->
+                        <img src="../../../img/img/рыбка.jpg" alt="Картинка рыбы" class="small-img">
+                    </a>
+                    <figcaption>Фото: пресс-служба экспедиции</figcaption>
+                </figure>
+
+                <p>Международная группа ученых обнаружила необычную светящуюся рыбу на глубине 4000 метров. Исследование продолжается.</p>
+                <p class="news-date">Дата: <time datetime="2026-09-10">10.09.2026</time></p>
+            </article>
+
+            <!-- Вторая новость -->
+            <article class="news-card">
+                <h3>Прорыв в области ИИ</h3>
+
+                <figure>
+                    <!-- Ссылка оборачивает картинку целиком -->
+                    <a href="../../pages/news.html">
+                        <img src="../../../img/img/ии.jpg" alt="Картинка нейросети" class="small-img">
+                    </a>
+                    <figcaption>Искусственный интеллект</figcaption>
+                </figure>
+
+                <p>Разработан новый алгоритм, который позволяет компьютерам понимать эмоции по голосу с точностью до 95%.</p>
+                <p class="news-date">Дата: <time datetime="2026-09-05">05.09.2026</time></p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+        <p>&copy; <time datetime="2026">2026</time> Цуканова Анна. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
