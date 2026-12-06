@@ -1,0 +1,72 @@
+/* Сброс стилей */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #000;
+}
+
+/* Общая обертка */
+.wrapper {
+    width: 800px;
+    margin: 20px auto;
+}
+
+/* Карточка с новостью */
+.news-block {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.news-block h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Контейнер для картинки и текста */
+.content {
+    overflow: hidden; /* Очистка обтекания */
+}
+
+/* Картинка слева */
+.left-img {
+    float: left;
+    width: 280px; /* Ширина картинки */
+    height: auto;
+    margin-right: 15px; /* Отступ справа от картинки */
+    margin-bottom: 10px;
+    border: 1px solid #999;
+}
+
+/* Текст */
+.news-block p {
+    text-align: justify;
+    line-height: 1.5;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+/* Ссылка "подробнее..." */
+.more-link {
+    display: block;
+    text-align: right;
+    color: #0000ff;
+    text-decoration: underline;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.more-link:hover {
+    text-decoration: none;
+    color: #cc0000;
+}

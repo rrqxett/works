@@ -1,0 +1,109 @@
+* {
+    color: #CC8000;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+}
+
+.wrapper {
+    width: 60%;
+    margin: 20px auto;
+}
+
+main {
+    border: 1px solid orange;
+    padding: 20px;
+}
+
+/* Верхнее меню */
+main nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    background-color: #FF9900;
+    padding: 0;
+    margin: 0;
+}
+
+main nav li {
+    display: inline-block;
+}
+
+main nav a {
+    display: block;
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+main nav a:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Заголовки */
+h1 {
+    color: #9B6100;
+    text-align: center;
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #9B6100;
+    text-align: center;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+/* Абзацы */
+p {
+    text-indent: 50px;
+    line-height: 33px;
+    text-align: justify;
+    margin: 0;
+    font-size: 17px;
+    padding: 0 10px;
+}
+
+p a {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Нижнее меню (подвал) */
+footer nav {
+    text-align: center;
+    margin: 20px 0;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer li {
+    display: inline-block;
+}
+
+footer li a {
+    color: #9B6100;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    padding: 0 10px;
+}
+
+footer li a:hover {
+    text-decoration: underline;
+    color: #000;
+}
